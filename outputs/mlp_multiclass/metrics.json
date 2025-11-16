@@ -1,0 +1,8 @@
+{
+  "train_acc": 0.846,
+  "val_acc": 0.864,
+  "test_acc": 0.82,
+  "best_lr": 0.01,
+  "best_tol": 0.0001,
+  "best_dim_hidden": 10
+}

@@ -1,0 +1,17 @@
+{
+  "one_vs_rest": {
+    "train_acc": 0.823,
+    "val_acc": 0.852,
+    "test_acc": 0.812
+  },
+  "softmax": {
+    "train_acc": 0.835,
+    "val_acc": 0.866,
+    "test_acc": 0.822
+  },
+  "mlp_multiclass": {
+    "train_acc": 0.653,
+    "val_acc": 0.622,
+    "test_acc": 0.62
+  }
+}

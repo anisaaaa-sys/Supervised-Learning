@@ -1,0 +1,26 @@
+{
+  "linear_regression": {
+    "train_acc": 0.721,
+    "val_acc": 0.76,
+    "test_acc": 0.72,
+    "test_precision": 0.6492146596858639,
+    "test_recall": 0.6294416243654822,
+    "test_f1": 0.6391752577319587
+  },
+  "logistic_regression": {
+    "train_acc": 0.718,
+    "val_acc": 0.762,
+    "test_acc": 0.724,
+    "test_precision": 0.656084656084656,
+    "test_recall": 0.6294416243654822,
+    "test_f1": 0.6424870466321243
+  },
+  "mlp": {
+    "train_acc": 0.907,
+    "val_acc": 0.936,
+    "test_acc": 0.906,
+    "test_precision": 0.8440366972477065,
+    "test_recall": 0.934010152284264,
+    "test_f1": 0.8867469879518072
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "trained_epochs": 503,
+  "train_acc": 0.719,
+  "val_acc": 0.76,
+  "test_acc": 0.726
+}
